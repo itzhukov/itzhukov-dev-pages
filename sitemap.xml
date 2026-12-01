@@ -6,6 +6,12 @@
     <xhtml:link rel="alternate" hreflang="ja" href="https://itzhukov.dev/ja" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://itzhukov.dev/" />
   </url>
+  <url><loc>https://itzhukov.dev/articles</loc><changefreq>monthly</changefreq><priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://itzhukov.dev/articles" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://itzhukov.dev/ru/articles" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://itzhukov.dev/ja/articles" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://itzhukov.dev/articles" />
+  </url>
   <url><loc>https://itzhukov.dev/about</loc><changefreq>monthly</changefreq><priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://itzhukov.dev/about" />
     <xhtml:link rel="alternate" hreflang="ru" href="https://itzhukov.dev/ru/about" />
@@ -36,6 +42,12 @@
     <xhtml:link rel="alternate" hreflang="ja" href="https://itzhukov.dev/ja" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://itzhukov.dev/" />
   </url>
+  <url><loc>https://itzhukov.dev/ru/articles</loc><changefreq>monthly</changefreq><priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://itzhukov.dev/articles" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://itzhukov.dev/ru/articles" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://itzhukov.dev/ja/articles" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://itzhukov.dev/articles" />
+  </url>
   <url><loc>https://itzhukov.dev/ru/about</loc><changefreq>monthly</changefreq><priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://itzhukov.dev/about" />
     <xhtml:link rel="alternate" hreflang="ru" href="https://itzhukov.dev/ru/about" />
@@ -65,6 +77,12 @@
     <xhtml:link rel="alternate" hreflang="ru" href="https://itzhukov.dev/ru" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://itzhukov.dev/ja" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://itzhukov.dev/" />
+  </url>
+  <url><loc>https://itzhukov.dev/ja/articles</loc><changefreq>monthly</changefreq><priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://itzhukov.dev/articles" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://itzhukov.dev/ru/articles" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://itzhukov.dev/ja/articles" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://itzhukov.dev/articles" />
   </url>
   <url><loc>https://itzhukov.dev/ja/about</loc><changefreq>monthly</changefreq><priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://itzhukov.dev/about" />
